@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/rollup-plugin-polyfill-node/)** | **[npm](https://www.npmjs.com/package/@stackline/rollup-plugin-polyfill-node)** | **[Issues](https://github.com/alexandroit/stackline-rollup-plugin-polyfill-node/issues)** | **[Repository](https://github.com/alexandroit/stackline-rollup-plugin-polyfill-node)**
 
-**Current package version:** `1.0.4`
+**Current package version:** `1.0.5`
 
 ---
+
+## What's new in 1.0.5
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases reported by `npm audit`.
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 1).
 
 ## Why this package?
 
@@ -56,7 +64,7 @@ This is a browser compatibility layer, not a Node.js runtime. Review the
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/rollup-plugin-polyfill-node@1.0.4` |
+| Package | `@stackline/rollup-plugin-polyfill-node@1.0.5` |
 | Node.js runtime | `>=14.0.0` |
 | CommonJS / primary entry | `./dist/index.js` |
 | ES module entry | `./dist/es/index.js` |

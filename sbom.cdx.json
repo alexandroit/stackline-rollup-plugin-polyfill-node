@@ -1,14 +1,14 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:15321f0e-a2f0-463e-a749-901c327c35c3",
+  "serialNumber": "urn:uuid:84345fd6-21ad-4cfa-a594-fceb16a1fda2",
   "version": 1,
   "metadata": {
     "component": {
       "type": "library",
       "name": "@stackline/rollup-plugin-polyfill-node",
-      "version": "1.0.2",
-      "purl": "pkg:npm/%40stackline/rollup-plugin-polyfill-node@1.0.2"
+      "version": "1.0.5",
+      "purl": "pkg:npm/%40stackline/rollup-plugin-polyfill-node@1.0.5"
     },
     "properties": [
       {
